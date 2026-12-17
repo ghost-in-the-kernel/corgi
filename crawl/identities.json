@@ -1,0 +1,409 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/disclaimers",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "DisclaimersPage",
+      "patterns": [
+        "/disclaimers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/*",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "ItemPage",
+      "patterns": [
+        "/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/startup-insurance",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "StartupInsurancePage",
+      "patterns": [
+        "/startup-insurance"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/customers",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "CustomersPage",
+      "patterns": [
+        "/customers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/about",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "AboutPage",
+      "patterns": [
+        "/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/customers/*",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "CustomerPage",
+      "patterns": [
+        "/customers/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/book-a-demo",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "BookADemoPage",
+      "patterns": [
+        "/book-a-demo"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/get-insured",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "GetInsuredPage",
+      "patterns": [
+        "/get-insured"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/saas",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "SaasPage",
+      "patterns": [
+        "/saas"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/ai",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "AiPage",
+      "patterns": [
+        "/ai"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/fintech",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "FintechPage",
+      "patterns": [
+        "/fintech"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/crypto",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "CryptoPage",
+      "patterns": [
+        "/crypto"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/market",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "MarketPage",
+      "patterns": [
+        "/market"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/health-tech",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "HealthTechPage",
+      "patterns": [
+        "/health-tech"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/partnerships",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "PartnershipsPage",
+      "patterns": [
+        "/partnerships"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/for-brokers",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "ForBrokersPage",
+      "patterns": [
+        "/for-brokers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/tech-eo",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "TechEoPage",
+      "patterns": [
+        "/tech-eo"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/hired-non-owned-auto",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "HiredNonOwnedAutoPage",
+      "patterns": [
+        "/hired-non-owned-auto"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/directors-and-officers",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "DirectorsAndOfficersPage",
+      "patterns": [
+        "/directors-and-officers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/crime",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "CrimePage",
+      "patterns": [
+        "/crime"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/umbrella",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "UmbrellaPage",
+      "patterns": [
+        "/umbrella"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/careers/*",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "CareerPage",
+      "patterns": [
+        "/careers/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/press-releases",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "PressReleasesPage",
+      "patterns": [
+        "/press-releases"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/press-releases/*",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "PressReleasePage",
+      "patterns": [
+        "/press-releases/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/featured-articles",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "FeaturedArticlesPage",
+      "patterns": [
+        "/featured-articles"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/blog",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/broker-licenses",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "BrokerLicensesPage",
+      "patterns": [
+        "/broker-licenses"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    },
+    {
+      "id": "type:/get-appointed",
+      "kind": "page-type",
+      "introducedAt": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9",
+      "cls": "GetAppointedPage",
+      "patterns": [
+        "/get-appointed"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e8b1586e93f26acc406667aff1ea07b4fe10b75271869e86f05a3685a9f524c9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "93511a797cb878305cce8b9e332bff5c2b78aea3",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-17T22:12:54.132Z",
+  "command": "suite-builder build https://www.corgi.insure/",
+  "templates": "crawl/www.corgi.insure.templates.json",
+  "crawl": "crawl/www.corgi.insure.crawl.json",
+  "crawlFileSaved": "2026-12-17T22:12:50.952Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "e8b1586e93f26acc",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1
+}
